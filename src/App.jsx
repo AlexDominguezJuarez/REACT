@@ -1,34 +1,24 @@
-import Header from "./components/Header";
+import Navbar from "./components/Navbar";
+import Hero from "./components/Hero";
 import Profile from "./components/Profile";
-import Skill from "./components/Skill";
+import Projects from "./components/Projects";
+import Skills from "./components/Skills";
+import Contact from "./components/Contact";
 import Footer from "./components/Footer";
+import "./styles/global.css"
 
 function App() {
     return (
-
-        <div>
-            <Header />
-
-
-            <Profile
-                name="Juan Pérez"
-                age={25}
-                profession="Desarrollador Web"
-            />
-
-            <h2>Habilidades</h2>
-            <ul>
-                <Skill text="JavaScript" />
-                <Skill text="React" />
-                <Skill text="Angular" />
-                <Skill text="HTML y CSS" />
-            </ul>
-
+        <>
+            <Navbar />
+            <Hero />
+            <Profile />
+            <Skills />
+            <Projects />
+            <Contact />
             <Footer />
-        </div>
+        </>
     );
 }
 
 export default App;
-
-

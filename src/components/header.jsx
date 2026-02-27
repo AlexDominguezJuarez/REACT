@@ -1,11 +1,12 @@
-function Header(){
-    return(
-        <header>
-        <h1>Mi primer proyecto</h1>
-        <p>Alex Dominguez Juarez</p>
+function Header() {
+    return (
+        <header className="header">
+            <div className="container">
+                <h1 className="main-title">Alex Domínguez Juárez</h1>
+                <p className="subtitle">Desarrollador Frontend</p>
+            </div>
         </header>
     );
 }
 
 export default Header;
-
